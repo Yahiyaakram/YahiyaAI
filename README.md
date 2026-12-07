@@ -6,7 +6,7 @@ Yahiya AI is a simple chatbot built with React, Node.js, Express, and Ollama. It
 
 ![Chat interface](Screenshots/ai.png)
 
-![Code generation](Screenshots/ai.png)
+![Code generation](Screenshots/ai1.png)
 
  Tech Stack
 
